@@ -3,44 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="택배메이트 - 배송 내역과 수익을 기록하고 관리하는 앱">
-  <title>택배메이트</title>
+  <meta name="description" content="워니계산기, 택배메이트 등 모바일 앱 공식 개발자 홈페이지">
+  <title>개발자 앱 소개 | 택배메이트 · 워니계산기</title>
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 48px 20px;
+      padding: 40px 20px 64px;
       color: #20242b;
       background: #f6f7f9;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
       line-height: 1.65;
     }
-    main {
-      width: min(100%, 680px);
-      margin: 8vh auto 0;
-      padding: 36px;
+    .wrap {
+      width: min(100%, 760px);
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      letter-spacing: -0.8px;
+    }
+    .subtitle {
+      margin: 0;
+      color: #596273;
+      font-size: 15px;
+    }
+    .app-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .card {
+      padding: 28px;
       background: #fff;
       border: 1px solid #e5e8ee;
       border-radius: 18px;
     }
-    h1 { margin: 0 0 12px; font-size: 36px; letter-spacing: -1px; }
-    p { margin: 0; color: #596273; }
-    nav { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 28px; }
-    a { color: #2457c5; font-weight: 600; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { margin-top: 32px; color: #838b98; font-size: 13px; }
-    @media (max-width: 480px) { main { padding: 26px 22px; } h1 { font-size: 30px; } }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.4px;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eef3ff;
+      color: #2457c5;
+    }
+    .card p {
+      margin: 0;
+      color: #596273;
+      font-size: 15px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 20px;
+    }
+    a {
+      color: #2457c5;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 28px;
+      padding: 18px 4px 0;
+      border-top: 1px solid #e5e8ee;
+      color: #838b98;
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    @media (max-width: 480px) {
+      .card { padding: 22px 20px; }
+      h1 { font-size: 26px; }
+      .card h2 { font-size: 20px; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>택배메이트</h1>
-    <p>배송 내역과 수익을 기록하고 관리할 수 있는 배송 업무 기록 앱입니다.</p>
-    <nav aria-label="관련 링크">
-      <a href="https://play.google.com/store/apps/details?id=com.kjw.deliverytracker" target="_blank" rel="noopener noreferrer">Google Play 앱 페이지</a>
-      <a href="/app-ads.txt">광고 게시자 정보(app-ads.txt)</a>
-    </nav>
-    <footer>택배메이트</footer>
+  <main class="wrap">
+    <header>
+      <h1>모바일 앱 소개</h1>
+      <p class="subtitle">일상과 여행, 업무를 편하게 만들어 주는 Android 앱을 개발하고 있습니다.</p>
+    </header>
+
+    <section class="app-grid" aria-label="출시 앱 목록">
+      <article class="card">
+        <div class="card-header">
+          <h2>워니계산기 (Woney Calculator)</h2>
+          <span class="badge">환율 · 여행 계산기</span>
+        </div>
+        <p>여러 나라 환율을 한눈에 비교하고 수식 계산, 환율 추세(7일~5년), 빠른 금액 및 팁·수수료 계산을 지원하는 다중 통화 계산기 앱입니다.</p>
+        <nav aria-label="워니계산기 관련 링크">
+          <a href="https://play.google.com/store/apps/details?id=com.yourcompany.currencycalculator" target="_blank" rel="noopener noreferrer">Google Play 앱 페이지</a>
+          <a href="https://denim-recorder-da9.notion.site/2b6dd868fd388073981af42bf80369c0" target="_blank" rel="noopener noreferrer">개인정보 처리방침</a>
+        </nav>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>택배메이트</h2>
+          <span class="badge">배송 · 수익 관리</span>
+        </div>
+        <p>배송 내역과 수익을 기록하고 관리할 수 있는 배송 업무 기록 앱입니다.</p>
+        <nav aria-label="택배메이트 관련 링크">
+          <a href="https://play.google.com/store/apps/details?id=com.kjw.deliverytracker" target="_blank" rel="noopener noreferrer">Google Play 앱 페이지</a>
+        </nav>
+      </article>
+    </section>
+
+    <footer>
+      <span>문의: <a href="mailto:kjw891224@gmail.com">kjw891224@gmail.com</a></span>
+      <div class="footer-links">
+        <a href="/app-ads.txt">광고 게시자 정보(app-ads.txt)</a>
+        <a href="https://denim-recorder-da9.notion.site/2b6dd868fd388073981af42bf80369c0" target="_blank" rel="noopener noreferrer">워니계산기 개인정보 처리방침</a>
+      </div>
+    </footer>
   </main>
 </body>
 </html>
